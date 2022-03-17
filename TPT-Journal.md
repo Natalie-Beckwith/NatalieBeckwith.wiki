@@ -1,4 +1,4 @@
-# Week #1
+# Week #0
 ## 5.1
 
 Notes:
@@ -29,3 +29,35 @@ Notes:
 1) One example of digital empowerment is to go to a Library or a school where they provide a device and access to the internet
 2) An example of digital empowerment is to provide devices and free internet access.
 3) Some of Del Norte’s classes require assignments to be submitted online via Canvas. People who don’t have access to the internet are unable to submit assignments on Canvas.
+
+
+# Week #1:
+
+## 5.3
+
+Notes:
+* Humans are prone to errors and biased
+* There can be intentional or purposeful bias in computers
+* EX: Facebook, TikTok, Amazon, Alexa Google, Apple Siri, Netflix
+     * Has flaws in detecting accents or young voices
+     * Bias certain amount of information on certain watchers
+     * Purposeful exclusion
+
+GitHub Page Actions:
+1) No, the owner of the computer did not think this was intentional.
+2) Computers are designed to be unbiased
+3) It's likely that the person who designed the face detecting feature on the computer did not think this issue would happen. It's also likely that the creator only tested the facial recognition on themselves.
+4) No, I don't think this issue was supposed to be harmful. Computers are designed to function unbiased and without errors. However, the human programming the computer can be biased
+5) Yes, this issue should be corrected so that everyone can be able to access the facial recognition software, no matter what race.
+6) I would test the face recognizing with many different people, particularly people of different races to see if the computer is still able to work.
+
+## 5.4
+
+Notes:
+* Crowdsourcing- gathering data from a target audience to make improvements to code
+* EX: Wikipedia, using API's, forking GitHub code
+* All crypto exchanges are checked by 3 different miners
+
+GitHub Page Actions:
+1) One way to crowdsource my idea is by using a survey to get input from my peers on the website I am building
+2) During my AmLit class, I can make a google form about what are the best books that the students in that class can take so everyone can give my group input on what the best books are in my AmLit class.
